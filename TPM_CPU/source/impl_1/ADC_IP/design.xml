@@ -1,0 +1,516 @@
+<?xml version="1.0" ?>
+<ipxact:design xmlns:ipxact="http://www.accellera.org/XMLSchema/IPXACT/1685-2014" xmlns:lattice="http://www.latticesemi.com/lattice" xmlns:lsccip="http://www.latticesemi.com/XMLSchema/Radiant/ip">
+    <ipxact:vendor>latticesemi.com</ipxact:vendor>
+    <ipxact:library>module</ipxact:library>
+    <ipxact:name>ADC_IP</ipxact:name>
+    <ipxact:version>1.5.0</ipxact:version>
+    <ipxact:componentInstances>
+        <ipxact:componentInstance>
+            <ipxact:instanceName>lscc_adc_core_inst</ipxact:instanceName>
+            <ipxact:componentRef library="module" name="adc_core" vendor="latticesemi.com" version="1.5.0">
+                <ipxact:configurableElementValues>
+                    <ipxact:configurableElementValue referenceId="FAMILY">LIFCL</ipxact:configurableElementValue>
+                    <ipxact:configurableElementValue referenceId="DEVICE_TYPE">LIFCL-17</ipxact:configurableElementValue>
+                    <ipxact:configurableElementValue referenceId="PACKAGE_TYPE">QFN72</ipxact:configurableElementValue>
+                    <ipxact:configurableElementValue referenceId="SETUP_ADC_EN">True</ipxact:configurableElementValue>
+                    <ipxact:configurableElementValue referenceId="SETUP_CLK_DIV">2</ipxact:configurableElementValue>
+                    <ipxact:configurableElementValue referenceId="SETUP_ADC_DATA_FORMAT_SEL">STRAIGHT_BINARY</ipxact:configurableElementValue>
+                    <ipxact:configurableElementValue referenceId="SETUP_ADC0_VREF_SEL">INTERNAL</ipxact:configurableElementValue>
+                    <ipxact:configurableElementValue referenceId="SETUP_ADC0_VREF_VOLTAGE">1.2</ipxact:configurableElementValue>
+                    <ipxact:configurableElementValue referenceId="SETUP_ADC0_VREF_CFG">1P2_TO_1P4</ipxact:configurableElementValue>
+                    <ipxact:configurableElementValue referenceId="SETUP_ADC0_CONV_MODE">UNIPOLAR</ipxact:configurableElementValue>
+                    <ipxact:configurableElementValue referenceId="SETUP_ADC1_VREF_SEL">INTERNAL</ipxact:configurableElementValue>
+                    <ipxact:configurableElementValue referenceId="SETUP_ADC1_VREF_VOLTAGE">1.2</ipxact:configurableElementValue>
+                    <ipxact:configurableElementValue referenceId="SETUP_ADC1_VREF_CFG">1P2_TO_1P4</ipxact:configurableElementValue>
+                    <ipxact:configurableElementValue referenceId="SETUP_ADC1_CONV_MODE">UNIPOLAR</ipxact:configurableElementValue>
+                    <ipxact:configurableElementValue referenceId="SETUP_COMP1_EN">False</ipxact:configurableElementValue>
+                    <ipxact:configurableElementValue referenceId="SETUP_COMP1_SW_CTRL">DISABLED</ipxact:configurableElementValue>
+                    <ipxact:configurableElementValue referenceId="SETUP_COMP2_EN">False</ipxact:configurableElementValue>
+                    <ipxact:configurableElementValue referenceId="SETUP_COMP2_SW_CTRL">DISABLED</ipxact:configurableElementValue>
+                    <ipxact:configurableElementValue referenceId="SETUP_COMP3_EN">False</ipxact:configurableElementValue>
+                    <ipxact:configurableElementValue referenceId="SETUP_COMP3_SW_CTRL">DISABLED</ipxact:configurableElementValue>
+                    <ipxact:configurableElementValue referenceId="ADC0_CHANNEL_1_EN">False</ipxact:configurableElementValue>
+                    <ipxact:configurableElementValue referenceId="ADC0_CHANNEL_2_EN">False</ipxact:configurableElementValue>
+                    <ipxact:configurableElementValue referenceId="ADC0_CHANNEL_3_EN">True</ipxact:configurableElementValue>
+                    <ipxact:configurableElementValue referenceId="ADC0_CHANNEL_4_EN">False</ipxact:configurableElementValue>
+                    <ipxact:configurableElementValue referenceId="ADC0_CHANNEL_5_EN">False</ipxact:configurableElementValue>
+                    <ipxact:configurableElementValue referenceId="ADC0_CHANNEL_6_EN">False</ipxact:configurableElementValue>
+                    <ipxact:configurableElementValue referenceId="ADC0_CHANNEL_7_EN">False</ipxact:configurableElementValue>
+                    <ipxact:configurableElementValue referenceId="ADC0_CHANNEL_8_EN">False</ipxact:configurableElementValue>
+                    <ipxact:configurableElementValue referenceId="ADC1_CHANNEL_9_EN">True</ipxact:configurableElementValue>
+                    <ipxact:configurableElementValue referenceId="ADC1_CHANNEL_10_EN">False</ipxact:configurableElementValue>
+                    <ipxact:configurableElementValue referenceId="ADC1_CHANNEL_11_EN">False</ipxact:configurableElementValue>
+                    <ipxact:configurableElementValue referenceId="ADC1_CHANNEL_12_EN">False</ipxact:configurableElementValue>
+                    <ipxact:configurableElementValue referenceId="ADC1_CHANNEL_13_EN">False</ipxact:configurableElementValue>
+                    <ipxact:configurableElementValue referenceId="ADC1_CHANNEL_14_EN">False</ipxact:configurableElementValue>
+                    <ipxact:configurableElementValue referenceId="ADC1_CHANNEL_15_EN">False</ipxact:configurableElementValue>
+                    <ipxact:configurableElementValue referenceId="ADC1_CHANNEL_16_EN">False</ipxact:configurableElementValue>
+                </ipxact:configurableElementValues>
+            </ipxact:componentRef>
+        </ipxact:componentInstance>
+    </ipxact:componentInstances>
+    <ipxact:adHocConnections>
+        <ipxact:adHocConnection>
+            <ipxact:name>ADC_IP.adc_en_i</ipxact:name>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="ADC_IP" portRef="adc_en_i"/>
+                <ipxact:externalPortReference portRef="adc_en_i"/>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>ADC_IP.resetn_i</ipxact:name>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="ADC_IP" portRef="resetn_i"/>
+                <ipxact:externalPortReference portRef="adc_resetn_i"/>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>ADC_IP.clk_dclk_i</ipxact:name>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="ADC_IP" portRef="clk_dclk_i"/>
+                <ipxact:externalPortReference portRef="adc_clk_i"/>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>ADC_IP.clk_fabric_i</ipxact:name>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="ADC_IP" portRef="clk_fabric_i"/>
+                <ipxact:externalPortReference portRef="fab_clk_i"/>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>ADC_IP.cal_i</ipxact:name>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="ADC_IP" portRef="cal_i"/>
+                <ipxact:externalPortReference portRef="adc_cal_i"/>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>ADC_IP.soc_i</ipxact:name>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="ADC_IP" portRef="soc_i"/>
+                <ipxact:externalPortReference portRef="adc_soc_i"/>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>ADC_IP.calrdy_o</ipxact:name>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="ADC_IP" portRef="calrdy_o"/>
+                <ipxact:externalPortReference portRef="adc_calrdy_o"/>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>ADC_IP.chasel_i</ipxact:name>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="ADC_IP" portRef="chasel_i"/>
+                <ipxact:externalPortReference portRef="adc0_ch_sel_i">
+                    <ipxact:partSelect>
+                        <ipxact:range>
+                            <ipxact:left>3</ipxact:left>
+                            <ipxact:right>0</ipxact:right>
+                        </ipxact:range>
+                    </ipxact:partSelect>
+                </ipxact:externalPortReference>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>ADC_IP.chbsel_i</ipxact:name>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="ADC_IP" portRef="chbsel_i"/>
+                <ipxact:externalPortReference portRef="adc1_ch_sel_i">
+                    <ipxact:partSelect>
+                        <ipxact:range>
+                            <ipxact:left>3</ipxact:left>
+                            <ipxact:right>0</ipxact:right>
+                        </ipxact:range>
+                    </ipxact:partSelect>
+                </ipxact:externalPortReference>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>ADC_IP.cog_o</ipxact:name>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="ADC_IP" portRef="cog_o"/>
+                <ipxact:externalPortReference portRef="adc_cog_o"/>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>ADC_IP.eoc_o</ipxact:name>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="ADC_IP" portRef="eoc_o"/>
+                <ipxact:externalPortReference portRef="adc_eoc_o"/>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>ADC_IP.convstop_i</ipxact:name>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="ADC_IP" portRef="convstop_i"/>
+                <ipxact:externalPortReference portRef="adc_convstop_i"/>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>ADC_IP.da_o</ipxact:name>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="ADC_IP" portRef="da_o"/>
+                <ipxact:externalPortReference portRef="adc0_o">
+                    <ipxact:partSelect>
+                        <ipxact:range>
+                            <ipxact:left>11</ipxact:left>
+                            <ipxact:right>0</ipxact:right>
+                        </ipxact:range>
+                    </ipxact:partSelect>
+                </ipxact:externalPortReference>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>ADC_IP.db_o</ipxact:name>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="ADC_IP" portRef="db_o"/>
+                <ipxact:externalPortReference portRef="adc1_o">
+                    <ipxact:partSelect>
+                        <ipxact:range>
+                            <ipxact:left>11</ipxact:left>
+                            <ipxact:right>0</ipxact:right>
+                        </ipxact:range>
+                    </ipxact:partSelect>
+                </ipxact:externalPortReference>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>ADC_IP.dn0_i</ipxact:name>
+            <ipxact:tiedValue>open</ipxact:tiedValue>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="ADC_IP" portRef="dn0_i"/>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>ADC_IP.dp0_i</ipxact:name>
+            <ipxact:tiedValue>open</ipxact:tiedValue>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="ADC_IP" portRef="dp0_i"/>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>ADC_IP.dn1_i</ipxact:name>
+            <ipxact:tiedValue>open</ipxact:tiedValue>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="ADC_IP" portRef="dn1_i"/>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>ADC_IP.dp1_i</ipxact:name>
+            <ipxact:tiedValue>open</ipxact:tiedValue>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="ADC_IP" portRef="dp1_i"/>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>ADC_IP.chan1p_i</ipxact:name>
+            <ipxact:tiedValue>open</ipxact:tiedValue>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="ADC_IP" portRef="chan1p_i"/>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>ADC_IP.chan1n_i</ipxact:name>
+            <ipxact:tiedValue>open</ipxact:tiedValue>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="ADC_IP" portRef="chan1n_i"/>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>ADC_IP.chan2p_i</ipxact:name>
+            <ipxact:tiedValue>open</ipxact:tiedValue>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="ADC_IP" portRef="chan2p_i"/>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>ADC_IP.chan2n_i</ipxact:name>
+            <ipxact:tiedValue>open</ipxact:tiedValue>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="ADC_IP" portRef="chan2n_i"/>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>ADC_IP.chan3p_i</ipxact:name>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="ADC_IP" portRef="chan3p_i"/>
+                <ipxact:externalPortReference portRef="ADC_CP2"/>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>ADC_IP.chan3n_i</ipxact:name>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="ADC_IP" portRef="chan3n_i"/>
+                <ipxact:externalPortReference portRef="ADC_CN2"/>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>ADC_IP.chan4p_i</ipxact:name>
+            <ipxact:tiedValue>open</ipxact:tiedValue>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="ADC_IP" portRef="chan4p_i"/>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>ADC_IP.chan4n_i</ipxact:name>
+            <ipxact:tiedValue>open</ipxact:tiedValue>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="ADC_IP" portRef="chan4n_i"/>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>ADC_IP.chan5p_i</ipxact:name>
+            <ipxact:tiedValue>open</ipxact:tiedValue>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="ADC_IP" portRef="chan5p_i"/>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>ADC_IP.chan5n_i</ipxact:name>
+            <ipxact:tiedValue>open</ipxact:tiedValue>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="ADC_IP" portRef="chan5n_i"/>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>ADC_IP.chan6p_i</ipxact:name>
+            <ipxact:tiedValue>open</ipxact:tiedValue>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="ADC_IP" portRef="chan6p_i"/>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>ADC_IP.chan6n_i</ipxact:name>
+            <ipxact:tiedValue>open</ipxact:tiedValue>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="ADC_IP" portRef="chan6n_i"/>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>ADC_IP.chan7p_i</ipxact:name>
+            <ipxact:tiedValue>open</ipxact:tiedValue>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="ADC_IP" portRef="chan7p_i"/>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>ADC_IP.chan7n_i</ipxact:name>
+            <ipxact:tiedValue>open</ipxact:tiedValue>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="ADC_IP" portRef="chan7n_i"/>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>ADC_IP.chan8p_i</ipxact:name>
+            <ipxact:tiedValue>open</ipxact:tiedValue>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="ADC_IP" portRef="chan8p_i"/>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>ADC_IP.chan8n_i</ipxact:name>
+            <ipxact:tiedValue>open</ipxact:tiedValue>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="ADC_IP" portRef="chan8n_i"/>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>ADC_IP.chan9p_i</ipxact:name>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="ADC_IP" portRef="chan9p_i"/>
+                <ipxact:externalPortReference portRef="ADC_CP8"/>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>ADC_IP.chan9n_i</ipxact:name>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="ADC_IP" portRef="chan9n_i"/>
+                <ipxact:externalPortReference portRef="ADC_CN8"/>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>ADC_IP.chan10p_i</ipxact:name>
+            <ipxact:tiedValue>open</ipxact:tiedValue>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="ADC_IP" portRef="chan10p_i"/>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>ADC_IP.chan10n_i</ipxact:name>
+            <ipxact:tiedValue>open</ipxact:tiedValue>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="ADC_IP" portRef="chan10n_i"/>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>ADC_IP.chan11p_i</ipxact:name>
+            <ipxact:tiedValue>open</ipxact:tiedValue>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="ADC_IP" portRef="chan11p_i"/>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>ADC_IP.chan11n_i</ipxact:name>
+            <ipxact:tiedValue>open</ipxact:tiedValue>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="ADC_IP" portRef="chan11n_i"/>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>ADC_IP.chan12p_i</ipxact:name>
+            <ipxact:tiedValue>open</ipxact:tiedValue>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="ADC_IP" portRef="chan12p_i"/>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>ADC_IP.chan12n_i</ipxact:name>
+            <ipxact:tiedValue>open</ipxact:tiedValue>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="ADC_IP" portRef="chan12n_i"/>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>ADC_IP.chan13p_i</ipxact:name>
+            <ipxact:tiedValue>open</ipxact:tiedValue>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="ADC_IP" portRef="chan13p_i"/>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>ADC_IP.chan13n_i</ipxact:name>
+            <ipxact:tiedValue>open</ipxact:tiedValue>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="ADC_IP" portRef="chan13n_i"/>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>ADC_IP.chan14p_i</ipxact:name>
+            <ipxact:tiedValue>open</ipxact:tiedValue>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="ADC_IP" portRef="chan14p_i"/>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>ADC_IP.chan14n_i</ipxact:name>
+            <ipxact:tiedValue>open</ipxact:tiedValue>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="ADC_IP" portRef="chan14n_i"/>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>ADC_IP.chan15p_i</ipxact:name>
+            <ipxact:tiedValue>open</ipxact:tiedValue>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="ADC_IP" portRef="chan15p_i"/>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>ADC_IP.chan15n_i</ipxact:name>
+            <ipxact:tiedValue>open</ipxact:tiedValue>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="ADC_IP" portRef="chan15n_i"/>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>ADC_IP.chan16p_i</ipxact:name>
+            <ipxact:tiedValue>open</ipxact:tiedValue>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="ADC_IP" portRef="chan16p_i"/>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>ADC_IP.chan16n_i</ipxact:name>
+            <ipxact:tiedValue>open</ipxact:tiedValue>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="ADC_IP" portRef="chan16n_i"/>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>ADC_IP.comp1in_io</ipxact:name>
+            <ipxact:tiedValue>open</ipxact:tiedValue>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="ADC_IP" portRef="comp1in_io"/>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>ADC_IP.comp1ip_io</ipxact:name>
+            <ipxact:tiedValue>open</ipxact:tiedValue>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="ADC_IP" portRef="comp1ip_io"/>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>ADC_IP.comp1ol_o</ipxact:name>
+            <ipxact:tiedValue>open</ipxact:tiedValue>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="ADC_IP" portRef="comp1ol_o"/>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>ADC_IP.comp1o_o</ipxact:name>
+            <ipxact:tiedValue>open</ipxact:tiedValue>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="ADC_IP" portRef="comp1o_o"/>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>ADC_IP.comp2in_io</ipxact:name>
+            <ipxact:tiedValue>open</ipxact:tiedValue>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="ADC_IP" portRef="comp2in_io"/>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>ADC_IP.comp2ip_io</ipxact:name>
+            <ipxact:tiedValue>open</ipxact:tiedValue>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="ADC_IP" portRef="comp2ip_io"/>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>ADC_IP.comp2ol_o</ipxact:name>
+            <ipxact:tiedValue>open</ipxact:tiedValue>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="ADC_IP" portRef="comp2ol_o"/>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>ADC_IP.comp2o_o</ipxact:name>
+            <ipxact:tiedValue>open</ipxact:tiedValue>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="ADC_IP" portRef="comp2o_o"/>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>ADC_IP.comp3in_io</ipxact:name>
+            <ipxact:tiedValue>open</ipxact:tiedValue>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="ADC_IP" portRef="comp3in_io"/>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>ADC_IP.comp3ip_io</ipxact:name>
+            <ipxact:tiedValue>open</ipxact:tiedValue>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="ADC_IP" portRef="comp3ip_io"/>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>ADC_IP.comp3ol_o</ipxact:name>
+            <ipxact:tiedValue>open</ipxact:tiedValue>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="ADC_IP" portRef="comp3ol_o"/>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>ADC_IP.comp3o_o</ipxact:name>
+            <ipxact:tiedValue>open</ipxact:tiedValue>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="ADC_IP" portRef="comp3o_o"/>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+    </ipxact:adHocConnections>
+</ipxact:design>

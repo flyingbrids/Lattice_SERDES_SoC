@@ -1,0 +1,16 @@
+<?xml version="1.0" ?>
+<RadiantModule architecture="je5d00" date="2026 10 29 16:20:03" device="LIFCL-17" device_int="je5d15" display_module="ADC_Core" display_vendor="latticesemi.com" family="LIFCL" gen_platform="Radiant" gen_platform_version="2025.2.0.48.0" generator="ipgen" library="module" module="adc_core" name="ADC_IP" operation="Commercial" package="QFN72" package_int="QFN72" partnumber="LIFCL-17-9SG72C" source_format="Verilog" speed="9_Low-Power_1.0V" speed_int="6" vendor="latticesemi.com" version="1.5.0">
+ <Package>
+  <File modified="2026 10 29 16:20:03" name="rtl/ADC_IP_bb.v" type="black_box_verilog"/>
+  <File modified="2026 10 29 16:20:03" name="ADC_IP.cfg" type="cfg"/>
+  <File modified="2026 10 29 16:20:03" name="misc/ADC_IP_tmpl.v" type="template_verilog"/>
+  <File modified="2026 10 29 16:20:03" name="misc/ADC_IP_tmpl.vhd" type="template_vhdl"/>
+  <File modified="2026 10 29 16:20:03" name="rtl/ADC_IP.v" type="top_level_verilog"/>
+  <File modified="2026 10 29 16:20:03" name="constraints/ADC_IP.ldc" type="timing_constraints"/>
+  <File modified="2026 10 29 16:20:03" name="testbench/dut_params.v" type="dependency_file"/>
+  <File modified="2026 10 29 16:20:03" name="testbench/dut_inst.v" type="dependency_file"/>
+  <File modified="2026 10 29 16:20:03" name="component.xml" type="IP-XACT_component"/>
+  <File modified="2026 10 29 16:20:03" name="design.xml" type="IP-XACT_design"/>
+  <File modified="2025 10 18 04:21:45" name="testbench/tb_top.v" type="testbench_verilog"/>
+ </Package>
+</RadiantModule>

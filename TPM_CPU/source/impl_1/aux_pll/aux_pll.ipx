@@ -1,0 +1,16 @@
+<?xml version="1.0" ?>
+<RadiantModule architecture="je5d00" date="2026 10 30 16:15:26" device="LIFCL-17" device_int="je5d15" display_module="PLL" display_vendor="latticesemi.com" family="LIFCL" gen_platform="Radiant" gen_platform_version="2025.2.0.48.0" generator="ipgen" library="module" module="pll" name="aux_pll" operation="Commercial" package="QFN72" package_int="QFN72" partnumber="LIFCL-17-9SG72C" source_format="Verilog" speed="9_Low-Power_1.0V" speed_int="6" vendor="latticesemi.com" version="1.9.1">
+ <Package>
+  <File modified="2026 10 30 16:15:25" name="rtl/aux_pll_bb.v" type="black_box_verilog"/>
+  <File modified="2026 10 30 16:15:25" name="aux_pll.cfg" type="cfg"/>
+  <File modified="2026 10 30 16:15:25" name="misc/aux_pll_tmpl.v" type="template_verilog"/>
+  <File modified="2026 10 30 16:15:25" name="misc/aux_pll_tmpl.vhd" type="template_vhdl"/>
+  <File modified="2026 10 30 16:15:25" name="rtl/aux_pll.v" type="top_level_verilog"/>
+  <File modified="2026 10 30 16:15:25" name="constraints/aux_pll.ldc" type="timing_constraints"/>
+  <File modified="2026 10 30 16:15:25" name="testbench/dut_params.v" type="dependency_file"/>
+  <File modified="2026 10 30 16:15:25" name="testbench/dut_inst.v" type="dependency_file"/>
+  <File modified="2026 10 30 16:15:25" name="component.xml" type="IP-XACT_component"/>
+  <File modified="2026 10 30 16:15:25" name="design.xml" type="IP-XACT_design"/>
+  <File modified="2025 10 18 04:21:47" name="testbench/tb_top.v" type="testbench_verilog"/>
+ </Package>
+</RadiantModule>

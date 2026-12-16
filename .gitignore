@@ -1,0 +1,64 @@
+# Build and generated directories
+/build/
+/.metadata/
+/TPM_CPU/impl_1/
+/TPM_CPU/sge/
+/TPM_CPU/verification/
+/TPM_CPU/TPM_CPU_tcr.dir/
+/TPM_CPU/SoC_simulation/qrun.out/
+/riscv_mc_helloworld/Debug/
+/riscv_mc_helloworld/build/
+/riscv_mc_helloworld/.settings/
+
+# Propel Builder generated files in /TPM_CPU/TPM_CPU (keep only top-level wrapper)
+/TPM_CPU/TPM_CPU/*
+!/TPM_CPU/TPM_CPU/TPM_CPU_Top.v
+
+# Lattice catalog IPs in /propel_ip_local (auto-downloaded by propel_rebuild.tcl; keep only custom IP)
+/propel_ip_local/*
+!/propel_ip_local/rapiscan_ip_APB_register_1.0.3/
+
+# Unused legacy IP copy
+/TPM_CPU/source/impl_1/1.0.2/
+
+# Radiant & Propel root-level IDE state, logs, dumps, and generated artifacts
+/TPM_CPU/.floorplanner.ini
+/TPM_CPU/.ng_run_manager.ini
+/TPM_CPU/.setting.ini
+/TPM_CPU/*.bin
+/TPM_CPU/flist_design.f
+/TPM_CPU/TPM_CPU_tcl.html
+/TPM_CPU/promote.pfl
+/TPM_CPU/promote.xml
+/TPM_CPU/radiant_setup_template.tcl
+/TPM_CPU/reportview.xml
+*.log
+*.dmp
+*.sbx
+transcript
+
+# Simulation generated outputs & intermediates (keep scripts/config: *.ps1, *.f, *.tcl, *.do, *.spf)
+/TPM_CPU/SoC_simulation/._*
+/TPM_CPU/SoC_simulation/*.sort
+/TPM_CPU/SoC_simulation/*.tops
+/TPM_CPU/SoC_simulation/*.vdo
+/TPM_CPU/SoC_simulation/source_files.lst
+*.wlf
+*.vstf
+wlft*
+
+# Eclipse launch configs
+*.launch
+
+# Reveal debugger / programmer / trace artifacts
+*.rva
+*.rvl
+*.rvs
+!/TPM_CPU/source/impl_1/*.rva
+!/TPM_CPU/source/impl_1/*.rvl
+!/TPM_CPU/source/impl_1/*.rvs
+*.svf
+*.trc
+*.xcf
+*.recovery
+*.zip

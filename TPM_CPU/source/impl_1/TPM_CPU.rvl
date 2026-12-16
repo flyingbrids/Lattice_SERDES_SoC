@@ -1,0 +1,155 @@
+<Project Date="2026-11-03" ModBy="Inserter" Name="C:/Project/nextGEN_TPM/SoC_Dev/TPM_CPU/TPM_CPU.rvl" SigType="0">
+    <IP Version="1_6_042617"/>
+    <Design DesignEntry="Schematic/Mixed HDL" DesignName="TPM_CPU" DeviceFamily="LIFCL" DeviceName="LIFCL-17" JTAG="hard" Stage="presyn" Synthesis="synplify"/>
+    <Core ID="0" Insert="1" InsertDataset="0" Name="TPM_CPU_Top_LA0" Reveal_sig="717679379">
+        <Setting>
+            <Clock EnableClk="" EnableClk_Pri="0" SampleClk="internal_rx_clk" SampleEnable="0"/>
+            <TraceBuffer BitTimeStamp="0" BufferDepth="1024" Implementation="0" IncTrigSig="0" hasTimeStamp="0"/>
+            <Capture MinSamplesPerTrig="8" Mode="0"/>
+            <Event CntEnable="0" MaxEventCnt="8"/>
+            <TrigOut EnableTrigOut="0" MinPulseWidth="0" Polarity="0" TrigOutNet="reveal_debug_TPM_CPU_Top_LA0_net" TrigOutNetType="1"/>
+            <DistRAM Disable="0"/>
+        </Setting>
+        <Dataset Name="Base">
+            <Trace>
+                <Bus Name="internal_data">
+                    <Sig Name="internal_data:0" Type="SIG"/>
+                    <Sig Name="internal_data:1" Type="SIG"/>
+                    <Sig Name="internal_data:2" Type="SIG"/>
+                    <Sig Name="internal_data:3" Type="SIG"/>
+                    <Sig Name="internal_data:4" Type="SIG"/>
+                    <Sig Name="internal_data:5" Type="SIG"/>
+                    <Sig Name="internal_data:6" Type="SIG"/>
+                    <Sig Name="internal_data:7" Type="SIG"/>
+                    <Sig Name="internal_data:8" Type="SIG"/>
+                    <Sig Name="internal_data:9" Type="SIG"/>
+                    <Sig Name="internal_data:10" Type="SIG"/>
+                    <Sig Name="internal_data:11" Type="SIG"/>
+                    <Sig Name="internal_data:12" Type="SIG"/>
+                    <Sig Name="internal_data:13" Type="SIG"/>
+                </Bus>
+                <Sig Name="internal_data_valid" Type="SIG"/>
+                <Sig Name="internal_ready" Type="SIG"/>
+                <Bus Name="adc_status_reg">
+                    <Sig Name="adc_status_reg:0" Type="SIG"/>
+                    <Sig Name="adc_status_reg:1" Type="SIG"/>
+                    <Sig Name="adc_status_reg:2" Type="SIG"/>
+                    <Sig Name="adc_status_reg:3" Type="SIG"/>
+                    <Sig Name="adc_status_reg:4" Type="SIG"/>
+                    <Sig Name="adc_status_reg:5" Type="SIG"/>
+                    <Sig Name="adc_status_reg:6" Type="SIG"/>
+                    <Sig Name="adc_status_reg:7" Type="SIG"/>
+                    <Sig Name="adc_status_reg:8" Type="SIG"/>
+                    <Sig Name="adc_status_reg:9" Type="SIG"/>
+                    <Sig Name="adc_status_reg:10" Type="SIG"/>
+                    <Sig Name="adc_status_reg:11" Type="SIG"/>
+                    <Sig Name="adc_status_reg:12" Type="SIG"/>
+                    <Sig Name="adc_status_reg:13" Type="SIG"/>
+                    <Sig Name="adc_status_reg:14" Type="SIG"/>
+                    <Sig Name="adc_status_reg:15" Type="SIG"/>
+                </Bus>
+                <Bus Name="adc_control_reg">
+                    <Sig Name="adc_control_reg:0" Type="SIG"/>
+                    <Sig Name="adc_control_reg:1" Type="SIG"/>
+                    <Sig Name="adc_control_reg:2" Type="SIG"/>
+                    <Sig Name="adc_control_reg:3" Type="SIG"/>
+                    <Sig Name="adc_control_reg:4" Type="SIG"/>
+                    <Sig Name="adc_control_reg:5" Type="SIG"/>
+                    <Sig Name="adc_control_reg:6" Type="SIG"/>
+                    <Sig Name="adc_control_reg:7" Type="SIG"/>
+                    <Sig Name="adc_control_reg:8" Type="SIG"/>
+                    <Sig Name="adc_control_reg:9" Type="SIG"/>
+                    <Sig Name="adc_control_reg:10" Type="SIG"/>
+                    <Sig Name="adc_control_reg:11" Type="SIG"/>
+                    <Sig Name="adc_control_reg:12" Type="SIG"/>
+                    <Sig Name="adc_control_reg:13" Type="SIG"/>
+                    <Sig Name="adc_control_reg:14" Type="SIG"/>
+                    <Sig Name="adc_control_reg:15" Type="SIG"/>
+                </Bus>
+                <Bus Name="adc1_result">
+                    <Sig Name="adc1_result:0" Type="SIG"/>
+                    <Sig Name="adc1_result:1" Type="SIG"/>
+                    <Sig Name="adc1_result:2" Type="SIG"/>
+                    <Sig Name="adc1_result:3" Type="SIG"/>
+                    <Sig Name="adc1_result:4" Type="SIG"/>
+                    <Sig Name="adc1_result:5" Type="SIG"/>
+                    <Sig Name="adc1_result:6" Type="SIG"/>
+                    <Sig Name="adc1_result:7" Type="SIG"/>
+                    <Sig Name="adc1_result:8" Type="SIG"/>
+                    <Sig Name="adc1_result:9" Type="SIG"/>
+                    <Sig Name="adc1_result:10" Type="SIG"/>
+                    <Sig Name="adc1_result:11" Type="SIG"/>
+                    <Sig Name="adc1_result:12" Type="SIG"/>
+                    <Sig Name="adc1_result:13" Type="SIG"/>
+                    <Sig Name="adc1_result:14" Type="SIG"/>
+                    <Sig Name="adc1_result:15" Type="SIG"/>
+                </Bus>
+                <Bus Name="adc0_result">
+                    <Sig Name="adc0_result:0" Type="SIG"/>
+                    <Sig Name="adc0_result:1" Type="SIG"/>
+                    <Sig Name="adc0_result:2" Type="SIG"/>
+                    <Sig Name="adc0_result:3" Type="SIG"/>
+                    <Sig Name="adc0_result:4" Type="SIG"/>
+                    <Sig Name="adc0_result:5" Type="SIG"/>
+                    <Sig Name="adc0_result:6" Type="SIG"/>
+                    <Sig Name="adc0_result:7" Type="SIG"/>
+                    <Sig Name="adc0_result:8" Type="SIG"/>
+                    <Sig Name="adc0_result:9" Type="SIG"/>
+                    <Sig Name="adc0_result:10" Type="SIG"/>
+                    <Sig Name="adc0_result:11" Type="SIG"/>
+                    <Sig Name="adc0_result:12" Type="SIG"/>
+                    <Sig Name="adc0_result:13" Type="SIG"/>
+                    <Sig Name="adc0_result:14" Type="SIG"/>
+                    <Sig Name="adc0_result:15" Type="SIG"/>
+                </Bus>
+                <Bus Name="u_spi_master_top/u_spi_master/byte_cnt">
+                    <Sig Name="u_spi_master_top/u_spi_master/byte_cnt:0" Type="SIG"/>
+                    <Sig Name="u_spi_master_top/u_spi_master/byte_cnt:1" Type="SIG"/>
+                    <Sig Name="u_spi_master_top/u_spi_master/byte_cnt:2" Type="SIG"/>
+                    <Sig Name="u_spi_master_top/u_spi_master/byte_cnt:3" Type="SIG"/>
+                    <Sig Name="u_spi_master_top/u_spi_master/byte_cnt:4" Type="SIG"/>
+                    <Sig Name="u_spi_master_top/u_spi_master/byte_cnt:5" Type="SIG"/>
+                    <Sig Name="u_spi_master_top/u_spi_master/byte_cnt:6" Type="SIG"/>
+                    <Sig Name="u_spi_master_top/u_spi_master/byte_cnt:7" Type="SIG"/>
+                    <Sig Name="u_spi_master_top/u_spi_master/byte_cnt:8" Type="SIG"/>
+                </Bus>
+                <Bus Name="u_spi_master_top/u_spi_master/addr_ptr">
+                    <Sig Name="u_spi_master_top/u_spi_master/addr_ptr:0" Type="SIG"/>
+                    <Sig Name="u_spi_master_top/u_spi_master/addr_ptr:1" Type="SIG"/>
+                    <Sig Name="u_spi_master_top/u_spi_master/addr_ptr:2" Type="SIG"/>
+                    <Sig Name="u_spi_master_top/u_spi_master/addr_ptr:3" Type="SIG"/>
+                    <Sig Name="u_spi_master_top/u_spi_master/addr_ptr:4" Type="SIG"/>
+                    <Sig Name="u_spi_master_top/u_spi_master/addr_ptr:5" Type="SIG"/>
+                    <Sig Name="u_spi_master_top/u_spi_master/addr_ptr:6" Type="SIG"/>
+                    <Sig Name="u_spi_master_top/u_spi_master/addr_ptr:7" Type="SIG"/>
+                    <Sig Name="u_spi_master_top/u_spi_master/addr_ptr:8" Type="SIG"/>
+                </Bus>
+                <Bus Name="u_spi_master_top/u_spi_master/bit_cnt">
+                    <Sig Name="u_spi_master_top/u_spi_master/bit_cnt:0" Type="SIG"/>
+                    <Sig Name="u_spi_master_top/u_spi_master/bit_cnt:1" Type="SIG"/>
+                    <Sig Name="u_spi_master_top/u_spi_master/bit_cnt:2" Type="SIG"/>
+                </Bus>
+                <Bus Name="u_spi_master_top/u_spi_master/state">
+                    <Sig Name="u_spi_master_top/u_spi_master/state:0" Type="SIG"/>
+                    <Sig Name="u_spi_master_top/u_spi_master/state:1" Type="SIG"/>
+                    <Sig Name="u_spi_master_top/u_spi_master/state:2" Type="SIG"/>
+                </Bus>
+                <Sig Name="u_spi_master_top/start_i" Type="SIG"/>
+                <Sig Name="u_spi_master_top/busy_o" Type="SIG"/>
+                <Sig Name="adc_sen_o" Type="SIG"/>
+                <Sig Name="adc_sdio_io" Type="SIG"/>
+                <Sig Name="adc_sclk_o" Type="SIG"/>
+            </Trace>
+            <Trigger>
+                <TU ID="1" Serialbits="0" Sig="adc_sen_o," Type="0"/>
+                <TU ID="2" Serialbits="0" Sig="u_spi_master_top/start_i," Type="0"/>
+                <TU ID="3" Serialbits="0" Sig="internal_ready," Type="0"/>
+                <TU ID="4" Serialbits="0" Sig="internal_data_valid," Type="0"/>
+                <TE ID="1" MaxEvnCnt="1" MaxSequence="2" Resource="0"/>
+                <TE ID="2" MaxEvnCnt="1" MaxSequence="2" Resource="0"/>
+                <TE ID="3" MaxEvnCnt="1" MaxSequence="2" Resource="0"/>
+                <TE ID="4" MaxEvnCnt="1" MaxSequence="2" Resource="0"/>
+            </Trigger>
+        </Dataset>
+    </Core>
+</Project>

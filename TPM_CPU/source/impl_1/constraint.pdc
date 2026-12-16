@@ -1,0 +1,116 @@
+# ==============================================================================
+# Lattice Radiant Physical Design Constraints (PDC)
+# Target Device: LIFCL-1709SG72C
+# Top-Level Module: TPM_CPU_Top
+# Voltage Allocation: Bank 0 = 3.3V (LVCMOS33), Bank 1/5 = 1.8V (LVCMOS18/LVCMOS18H)
+# ==============================================================================
+
+# ------------------------------------------------------------------------------
+# 1. System Reference Clock Input (Pin 11)
+# ------------------------------------------------------------------------------
+ldc_set_location -site {11} [get_ports sys_clki_i]
+ldc_set_port -iobuf {PULLMODE=NONE IO_TYPE=LVCMOS18H} [get_ports sys_clki_i]
+
+# ------------------------------------------------------------------------------
+# 2. ADC Sample Clock Output (True LVDS Differential Pair - Pins 24 & 25)
+# Note: Pin 24 is assigned to the positive leg; Pin 25 is auto-claimed by LVDS.
+# ------------------------------------------------------------------------------
+ldc_set_location -site {24} [get_ports adc_clk_p_o]
+ldc_set_port -iobuf {IO_TYPE=LVDS} [get_ports adc_clk_p_o]
+
+# ------------------------------------------------------------------------------
+# 3. ADC Control & Serial Interface I/Os
+# ------------------------------------------------------------------------------
+# Mirrored DCLK output to ADC (Pin 30)
+ldc_set_location -site {30} [get_ports dclk_o]
+ldc_set_port -iobuf {IO_TYPE=LVCMOS18H DRIVE=8} [get_ports dclk_o]
+
+# DCLK input from ADC dclk_out (Pin 36)
+ldc_set_location -site {36} [get_ports dclk_in_i]
+ldc_set_port -iobuf {PULLMODE=NONE IO_TYPE=LVCMOS18H} [get_ports dclk_in_i]
+
+# Frame Clock input (FCLK) from ADC (Pin 37)
+ldc_set_location -site {37} [get_ports fclk_i]
+ldc_set_port -iobuf {PULLMODE=NONE IO_TYPE=LVCMOS18H} [get_ports fclk_i]
+
+# Data Channel 0 / D11 input (Pin 33)
+ldc_set_location -site {33} [get_ports da0_i]
+ldc_set_port -iobuf {PULLMODE=NONE IO_TYPE=LVCMOS18H} [get_ports da0_i]
+
+# Data Channel 1 / D12 input (Pin 34)
+ldc_set_location -site {34} [get_ports da1_i]
+ldc_set_port -iobuf {PULLMODE=NONE IO_TYPE=LVCMOS18H} [get_ports da1_i]
+
+# ------------------------------------------------------------------------------
+# 4. SPI Interface I/Os (ADC, DAC & Flash)
+# ------------------------------------------------------------------------------
+# SPI Chip Select (ADC SEN) -> Pin 42 (Bank 1)
+ldc_set_location -site {42} [get_ports adc_sen_o]
+ldc_set_port -iobuf {IO_TYPE=LVCMOS18} [get_ports adc_sen_o]
+
+# SPI Chip Select (DAC SEN) -> Pin 23
+ldc_set_location -site {23} [get_ports dac_sen_o]
+ldc_set_port -iobuf {IO_TYPE=LVCMOS18H DRIVE=8} [get_ports dac_sen_o]
+
+# SPI Serial Clock (SCLK) -> Pin 44
+ldc_set_location -site {44} [get_ports adc_sclk_o]
+ldc_set_port -iobuf {IO_TYPE=LVCMOS18 DRIVE=8} [get_ports adc_sclk_o]
+
+# SPI Serial Data I/O (SDIO - ADC Bidirectional) -> Pin 31
+ldc_set_location -site {31} [get_ports adc_sdio_io]
+ldc_set_port -iobuf {PULLMODE=NONE IO_TYPE=LVCMOS18H} [get_ports adc_sdio_io]
+
+# ------------------------------------------------------------------------------
+# 5. SPI Flash Memory Interface (3.3V LVCMOS33 Standard - Bank 0)
+# ------------------------------------------------------------------------------
+# SPI Flash Clock (F_sclk) -> Pin 59
+ldc_set_location -site {59} [get_ports F_sclk]
+ldc_set_port -iobuf {IO_TYPE=LVCMOS33 DRIVE=8} [get_ports F_sclk]
+
+# SPI Flash Chip Select (F_CSn) -> Pin 56
+ldc_set_location -site {56} [get_ports F_CSn]
+ldc_set_port -iobuf {IO_TYPE=LVCMOS33 DRIVE=8} [get_ports F_CSn]
+
+# SPI Flash MOSI (F_MOSI) -> Pin 57
+ldc_set_location -site {57} [get_ports F_MOSI]
+ldc_set_port -iobuf {IO_TYPE=LVCMOS33 DRIVE=8} [get_ports F_MOSI]
+
+# SPI Flash MISO (F_MISO) -> Pin 51
+ldc_set_location -site {51} [get_ports F_MISO]
+ldc_set_port -iobuf {PULLMODE=UP IO_TYPE=LVCMOS33} [get_ports F_MISO]
+
+# ------------------------------------------------------------------------------
+# 6. CPU & Peripheral External IOs 
+# ------------------------------------------------------------------------------
+# LED Output -> Pin 9 (1.8V)
+ldc_set_location -site {9} [get_ports {led_o[0]}]
+ldc_set_port -iobuf {IO_TYPE=LVCMOS18H DRIVE=8} [get_ports {led_o[0]}]
+
+# ADC Reset -> Pin 43 (Bank 1 - 1.8V)
+ldc_set_location -site {43} [get_ports {ADC_reset[0]}]
+ldc_set_port -iobuf {IO_TYPE=LVCMOS18 DRIVE=8} [get_ports {ADC_reset[0]}]
+
+# UART 0 RX -> Pin 13 (1.8V)
+ldc_set_location -site {13} [get_ports uart_rxd_00_i]
+ldc_set_port -iobuf {PULLMODE=UP IO_TYPE=LVCMOS18H} [get_ports uart_rxd_00_i]
+
+# UART 0 TX -> Pin 14 (1.8V)
+ldc_set_location -site {14} [get_ports uart_txd_00_o]
+ldc_set_port -iobuf {IO_TYPE=LVCMOS18H DRIVE=8} [get_ports uart_txd_00_o]
+
+# UART 1 RX -> Pin 55 (Bank 0 - 3.3V LVCMOS33)
+ldc_set_location -site {55} [get_ports uart_rxd_01_i]
+ldc_set_port -iobuf {PULLMODE=UP IO_TYPE=LVCMOS33} [get_ports uart_rxd_01_i]
+
+# UART 1 TX -> Pin 52 (Bank 0 - 3.3V LVCMOS33)
+ldc_set_location -site {52} [get_ports uart_txd_01_o]
+ldc_set_port -iobuf {IO_TYPE=LVCMOS33 DRIVE=8} [get_ports uart_txd_01_o]
+
+# UART Drive Control -> Pin 53 (Bank 0 - 3.3V LVCMOS33 Bidirectional)
+ldc_set_location -site {53} [get_ports {uart_drive[0]}]
+ldc_set_port -iobuf {PULLMODE=UP IO_TYPE=LVCMOS33 DRIVE=8} [get_ports {uart_drive[0]}]
+
+# ------------------------------------------------------------------------------
+# Explicit JTAG Pin Constraints (Bank 1 - 1.8V)
+# ------------------------------------------------------------------------------
+ldc_set_port -iobuf {IO_TYPE=LVCMOS18} [get_ports {TCK TDI TDO TMS}]

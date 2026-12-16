@@ -1,0 +1,8 @@
+﻿<?xml version="1.0" encoding="UTF-8" ?>
+<propelProject>
+    <builder-resource>
+        <socProject sbxfile="../build/propel/TPM_CPU/TPM_CPU/TPM_CPU.sbx" />
+        <verifyProject sbxfile="../build/propel/TPM_CPU/verification/TPM_CPU_v.sbx" />
+    </builder-resource>
+    <builderInfo version="2025.1.0.2506031608" />
+</propelProject>
