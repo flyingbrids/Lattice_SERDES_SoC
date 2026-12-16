@@ -38,7 +38,7 @@
 transcript
 
 # Simulation generated outputs & intermediates (keep scripts/config: *.ps1, *.f, *.tcl, *.do, *.spf)
-/TPM_CPU/SoC_simulation/._*
+._*
 /TPM_CPU/SoC_simulation/*.sort
 /TPM_CPU/SoC_simulation/*.tops
 /TPM_CPU/SoC_simulation/*.vdo

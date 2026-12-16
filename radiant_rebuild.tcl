@@ -6,20 +6,20 @@ set device "LIFCL-17-9SG72C"
 set performance "9_Low-Power_1.0V"
 
 set propel_sources [list \
-    [file join $builder_design_dir lib latticesemi.com ip ADC_rst 1.8.0 ADC_rst.ipx] \
+    [file join $builder_design_dir lib latticesemi.com ip ADC_rst 1.8.1 ADC_rst.ipx] \
     [file join $builder_design_dir lib rapiscan ip APB2Fabric 1.0.3 APB2Fabric.ipx] \
     [file join $builder_design_dir lib latticesemi.com module ahbl0 1.4.0 ahbl0.ipx] \
     [file join $builder_design_dir lib latticesemi.com module ahbl2apb0 1.2.0 ahbl2apb0.ipx] \
     [file join $builder_design_dir lib latticesemi.com module apb0 1.3.0 apb0.ipx] \
     [file join $builder_design_dir lib latticesemi.com ip cpu0 2.8.0 cpu0.ipx] \
-    [file join $builder_design_dir lib latticesemi.com ip gpio0 1.8.0 gpio0.ipx] \
+    [file join $builder_design_dir lib latticesemi.com ip gpio0 1.8.1 gpio0.ipx] \
     [file join $builder_design_dir lib latticesemi.com module pll0 1.9.1 pll0.ipx] \
-    [file join $builder_design_dir lib latticesemi.com ip sync_handshake 1.8.0 sync_handshake.ipx] \
+    [file join $builder_design_dir lib latticesemi.com ip sync_handshake 1.8.1 sync_handshake.ipx] \
     [file join $builder_design_dir lib latticesemi.com ip system0 2.4.0 system0.ipx] \
     [file join $builder_design_dir lib latticesemi.com ip timer 1.4.0 timer.ipx] \
     [file join $builder_design_dir lib latticesemi.com ip uart0 1.4.0 uart0.ipx] \
     [file join $builder_design_dir lib latticesemi.com ip uart1 1.4.0 uart1.ipx] \
-    [file join $builder_design_dir lib latticesemi.com ip uart_drive_en 1.8.0 uart_drive_en.ipx] \
+    [file join $builder_design_dir lib latticesemi.com ip uart_drive_en 1.8.1 uart_drive_en.ipx] \
     [file join $builder_design_dir TPM_CPU.v] \
     [file join $radiant_dir TPM_CPU TPM_CPU_Top.v]]
 
